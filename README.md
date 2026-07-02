@@ -35,10 +35,10 @@ src/
 
 ## 🚀 Getting Started
 
-### Clone the repository
+### repository
 
 ```bash
-git clone https://github.com/your-username/react-portfolio.git
+https://creative-sundae-3df4a6.netlify.app
 ```
 
 ### Navigate to the project folder
